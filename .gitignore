@@ -1,0 +1,25 @@
+# Private (not for the public repo)
+/docs/
+/img/
+TASKS.md
+
+# Secrets
+.env*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+dist/
+.sanity/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Logs
+npm-debug.log*
