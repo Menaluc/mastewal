@@ -1,0 +1,23 @@
+:root {
+    /* Colors */
+    --forest: #1B4A40;
+    --forest-deep: #153831;
+    --bg: #0B0B0B;
+    --paper: #141414;
+    --linen: #121A17;
+    --sage: #3A5F55;
+    --ink: #EDE8DF;
+    --muted: #A5ADA9;
+    --champagne: #C9B48E;
+    --hairline: #2A2A2A;
+    --on-forest: #F7F4EE;
+    --on-champagne: #0F1F1B;
+
+    /* Radius */
+    --radius: 0;
+    --radius-round: 9999px;
+
+    /* Spacing */
+    --section-space: 64px;
+    --grid-gap: 32px;
+}
