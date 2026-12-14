@@ -1,0 +1,9 @@
+{
+    "name": "mastewal",
+    "private": true,
+    "workspaces": [
+        "web",
+        "studio"
+    ],
+    "scripts": {}
+}
